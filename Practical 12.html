@@ -1,0 +1,99 @@
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+<center><h2><u>Student Registration Form</u></h2></center>
+
+<form action="Practical 12.php" method="post">
+    <fieldset>
+        <legend><b>Personal Information</b></legend>
+
+        Full Name: <input type="text" name="fullname"><br><br>
+        Email: <input type="email" name="email"><br><br>
+        Mobile Number: <input type="tel" name="mobile"><br><br>
+        Date of Birth: <input type="date" name="dob"><br><br>
+        Gender:
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <br><br>
+
+        Profile Photo: <input type="file" name="photo">
+    </fieldset>
+    <br>
+
+    <fieldset>
+        <legend><b>Address Information</b></legend>
+        Address:<br>
+        <textarea name="address" rows="3" cols="30"></textarea><br><br>
+        City: <input type="text" name="city"><br><br>
+        State:
+        <select name="state">
+            <option>Gujarat</option>
+            <option>Maharashtra</option>
+            <option>Rajasthan</option>
+            <option>Other</option>
+        </select><br><br>
+
+        Pincode: <input type="number" name="pincode">
+    </fieldset>
+    <br>
+
+    <fieldset>
+        <legend><b>Academic Information</b></legend>
+
+        Enrollment Number: <input type="text" name="enrollment"><br><br>
+
+        Department:
+        <select name="dept">
+            <option>Computer Engineering</option>
+            <option>Electronics and Communication Engineering</option>
+            <option>Electrical Engineering</option>
+            <option>Information Technology</option>
+            <option>Information and Communication Technology</option>
+            <option>Textile Designing</option>
+            <option>Architecture Assistantship</option>
+            <option>Civil Engineering</option>
+        </select><br><br>
+
+        Semester:
+        <select name="semester">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+        </select><br><br>
+
+        Previous Percentage (10th):
+        <input type="number" step="0.01" name="percentage">
+    </fieldset>
+    <br>
+
+    <fieldset>
+        <legend><b>Other Details</b></legend>
+
+        Skills:<br>
+        <input type="checkbox" name="skills[]" value="Programming"> Programming<br>
+        <input type="checkbox" name="skills[]" value="Design"> Design<br>
+        <input type="checkbox" name="skills[]" value="Writing"> Writing<br>
+        <input type="checkbox" name="skills[]" value="Reading"> Reading<br>
+        <input type="checkbox" name="skills[]" value="Research"> Reasearching<br>
+        <input type="checkbox" name="skills[]" value="Speech"> Speeching<br><br>
+
+        Preferred Class Time: <input type="time" name="classtime"><br><br>
+        Favorite Color: <input type="color" name="color"><br><br>
+        Create Password: <input type="password" name="password">
+    </fieldset>
+    <br>
+
+    <!-- Final -->
+    <input type="checkbox" name="terms"> I agree to terms and conditions
+    <br><br>
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+</form>
+</body>
+</html>
