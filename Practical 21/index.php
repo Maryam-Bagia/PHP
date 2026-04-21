@@ -1,3 +1,3 @@
 <?php
-require_once 'controllers/ContactController.php';
+require_once __DIR__ . '/../controllers/ContactController.php';
 ?>
